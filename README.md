@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/nagisa.png" width="96" alt=""></p>
+<p align="center"><img src="docs/kiori.png" width="96" alt=""></p>
 
-<h1 align="center">Nagisa</h1>
+<h1 align="center">Kiori</h1>
 
 <p align="center">Places to read manga, manhwa and webtoons in <b>Kiyume</b>, ready in one tap.</p>
 

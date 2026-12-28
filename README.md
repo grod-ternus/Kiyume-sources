@@ -1,11 +1,11 @@
-<p align="center"><img src="docs/kiyume-icon.png" width="96" alt=""></p>
+<p align="center"><img src="docs/nagisa.png" width="96" alt=""></p>
 
-<h1 align="center">Kiyume Sources</h1>
+<h1 align="center">Nagisa</h1>
 
-<p align="center">More than 100 places to read manga, manhwa and webtoons in <b>Kiyume</b>, ready in one tap.</p>
+<p align="center">Places to read manga, manhwa and webtoons in <b>Kiyume</b>, ready in one tap.</p>
 
 <p align="center">
-  <a href="https://grod-ternus.github.io/Kiyume-sources/install.html"><img src="https://img.shields.io/badge/Add%20to%20Kiyume-EF7D32?style=for-the-badge" alt="Add to Kiyume"></a>
+  <a href="https://grod-ternus.github.io/Kiyume-sources/install.html"><img src="https://img.shields.io/badge/Add%20to%20Kiyume-17474A?style=for-the-badge" alt="Add to Kiyume"></a>
 </p>
 
 ## How to add it
